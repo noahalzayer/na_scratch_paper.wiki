@@ -57,9 +57,23 @@ Once the script(s) are added and labeled. Once saved, you should see tabs for ea
 
 <img src="https://user-images.githubusercontent.com/32425349/74116496-a1b69180-4b68-11ea-9d2f-373fb64e0578.png" alt="image" width="450"/>
 
-If something goes wrong when attempting to parse your script, it will display error information in the window as well as the script editor
+### Simple vs Advanced Tabs
+**Simple**
 
-<img src="https://user-images.githubusercontent.com/32425349/74116786-e7c02500-4b69-11ea-8508-97f752f9b161.png" alt="image" width="450"/>
+If you simply have some functions that don't require input or special display, but just buttons to run, you can feed in a module that simply has defined functions and no special markup.
 
-For more information on creating and marking of scripts, see the [Module Markup Documentation](https://github.com/noahalzayer/na_scratch_paper/wiki/Module-Markup)
+<img src="https://user-images.githubusercontent.com/32425349/74117074-328e6c80-4b6b-11ea-9a44-6132de1c56c1.png" alt="image" width="450"/>
 
+The tool will simply create buttons for all of the callables unless excluded either through the right-click menu (more on that in [Workflow Features](https://github.com/noahalzayer/na_scratch_paper/wiki/Startup%3A-Using-The-Tool#workflow-features)), or adding _scratch_exclude_ to the top of the function docstring
+
+<img src="https://user-images.githubusercontent.com/32425349/74117153-8ef18c00-4b6b-11ea-87c8-ef7eabd90ab1.png" alt="image" width="450"/>
+
+
+For more information on creating and marking of scripts, see the [Module Markup Documentation Page](https://github.com/noahalzayer/na_scratch_paper/wiki/Module-Markup)
+
+## [Workflow Features](#workflow-features)
+### Refreshing
+If you make edits to your script and wish to refresh the tab, while restarting the tool will re-read the module in a fresh way (no need to hack in some sort of reload() call,) you can also press the refresh button in the top-right corner or in the menu.
+
+<img src="https://user-images.githubusercontent.com/32425349/74117714-68345500-4b6d-11ea-9c37-2f1f6a963313.png" alt="image" width="150"/>
+<img src="https://user-images.githubusercontent.com/32425349/74117681-5488ee80-4b6d-11ea-9a92-9463b1702d3b.png" alt="image" width="40"/>
