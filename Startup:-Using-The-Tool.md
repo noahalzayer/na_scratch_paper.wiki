@@ -53,3 +53,13 @@ If you don't have a script ready or need inspiration, see the "examples" folder 
 
 <img src="https://user-images.githubusercontent.com/32425349/74115818-bc3b3b80-4b65-11ea-9fec-e3265228d75c.png" alt="image" width="450"/>
 
+Once the script(s) are added and labeled. Once saved, you should see tabs for each of the scripts
+
+<img src="https://user-images.githubusercontent.com/32425349/74116496-a1b69180-4b68-11ea-9d2f-373fb64e0578.png" alt="image" width="450"/>
+
+If something goes wrong when attempting to parse your script, it will display error information in the window as well as the script editor
+
+<img src="https://user-images.githubusercontent.com/32425349/74116786-e7c02500-4b69-11ea-8508-97f752f9b161.png" alt="image" width="450"/>
+
+For more information on creating and marking of scripts, see the [Module Markup Documentation](https://github.com/noahalzayer/na_scratch_paper/wiki/Module-Markup)
+
