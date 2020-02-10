@@ -22,4 +22,4 @@ It was made for a Maya 2018+ environment primarily, but was designed to theoreti
 [Github](https://github.com/noahalzayer/na_scratch_paper/releases)
 
 ## How Does It Work?
-See the sidebar on this Wiki for more information
+See the sidebar on this Wiki for more information. [Startup: Using the Tool](https://github.com/noahalzayer/na_scratch_paper/wiki/Startup:-Using-The-Tool) is a good place to start.
