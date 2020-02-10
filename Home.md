@@ -17,8 +17,6 @@ It was made for a Maya 2018+ environment primarily, but was designed to theoreti
 
 
 ## Where Can I Get It?
-Gumroad
+[Gumroad](https://gum.co/FBaEC)
 
-Creative Crash
-
-Github
+[Github](https://github.com/noahalzayer/na_scratch_paper/releases)
