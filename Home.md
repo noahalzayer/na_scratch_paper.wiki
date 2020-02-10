@@ -20,3 +20,6 @@ It was made for a Maya 2018+ environment primarily, but was designed to theoreti
 [Gumroad](https://gum.co/FBaEC)
 
 [Github](https://github.com/noahalzayer/na_scratch_paper/releases)
+
+## How Does It Work?
+See the sidebar on this Wiki for more information
