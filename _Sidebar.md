@@ -7,7 +7,7 @@
 
 [Module Markup](https://github.com/noahalzayer/na_scratch_paper/wiki/Module-Markup)
 
-[Coding Documentation](https://github.com/noahalzayer/na_scratch_paper/wiki/Coding-Documentation)
+[Coding Documentation](https://github.com/noahalzayer/na_scratch_paper/wiki/Class-Documentation)
 
 ##
 ### Other
