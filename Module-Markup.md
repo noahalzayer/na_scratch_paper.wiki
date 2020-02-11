@@ -325,7 +325,10 @@ A checkbox
 **toolTip (str):**  A short piece of text to remind the user of the widget's function when hovered over with the mouse.
 
 **value (bool):** Default Value for the checkbox.
-## Troubleshooting 
+
+<p>&nbsp;</p>
+
+# Troubleshooting 
 
 If something goes wrong when attempting to parse your script, it will display error information in the window as well as the script editor
 
