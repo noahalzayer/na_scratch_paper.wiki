@@ -9,6 +9,7 @@
 # Installation
 First, download the required files from the [releases](https://github.com/noahalzayer/na_scratch_paper/releases) page and unzip the folder.
 
+
 ### Maya
 &nbsp;&nbsp;1. Drag maya_install.py in to the viewport in Maya
 
@@ -42,7 +43,7 @@ For Vanilla Python or other programs with PySide2, add the files in the scripts 
 If you added the shelf button using the maya_install.py method, it should appear on your shelf.
 <img src="https://user-images.githubusercontent.com/32425349/74114807-14bc0a00-4b61-11ea-95fc-45a38aad826b.png" alt="image" width="600"/>
 
-##
+###
 
 If you messed up and pressed cancel, you can drag the install script again and it won't error. However, if you've edited the na_scratch_paper* python scripts, you'll need to make a separate copy beforehand as the script will overwrite the modules as part of the process.
 
@@ -67,15 +68,15 @@ As the text in the window indicates, you'll first need to add scripts.
 <img src="https://user-images.githubusercontent.com/32425349/74115994-6d41d600-4b66-11ea-9879-a539c31cf2ba.png" alt="image" width="450"/>
 
 ###
-If you don't have a script ready or need inspiration, see the "examples" folder in the release zip
+If you don't have a script ready or need inspiration, see the [examples](https://github.com/noahalzayer/na_scratch_paper/tree/master/examples) folder
 
 <img src="https://user-images.githubusercontent.com/32425349/74115818-bc3b3b80-4b65-11ea-9fec-e3265228d75c.png" alt="image" width="450"/>
 
 ###
-Once the script(s) are added and labeled. Once saved, you should see tabs for each of the scripts
+Once the script(s) are added and labeled and the dialog is saved, you should see tabs for each of the scripts
+<img src="https://user-images.githubusercontent.com/32425349/74310113-3f54c100-4d21-11ea-92dd-5580c9444a29.png" alt="image" width="450"/>
 
-<img src="https://user-images.githubusercontent.com/32425349/74116496-a1b69180-4b68-11ea-9d2f-373fb64e0578.png" alt="image" width="450"/>
-
+&nbsp;
 ### Simple vs Advanced Tabs
 **Simple**
 
