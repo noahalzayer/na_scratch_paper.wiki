@@ -60,7 +60,11 @@ A separating line (using QFrame)
 <p>&nbsp;</p>
 
 ## lineEdit (string or eval return)
+
 A Regular QLineEdit with an optional label
+
+<img src="https://user-images.githubusercontent.com/32425349/74316650-cceadd80-4d2e-11ea-9db8-9e29b375a631.png" alt="image" width="600"/>
+
 ### Required:
  - **None**
 
@@ -87,6 +91,9 @@ A Regular QLineEdit with an optional label
 
 ## cmdLineEdit (string or eval return)
 A LineEdit with a button to run a command and fill the lineEdit with the return value
+
+<img src="https://user-images.githubusercontent.com/32425349/74316682-d96f3600-4d2e-11ea-8a18-6cb61b52e4c4.png" alt="image" width="600"/>
+
 ### Required:
  - **None**
 
@@ -119,6 +126,9 @@ A LineEdit with a button to run a command and fill the lineEdit with the return 
 
 ## browse (string)
 A cmdLineEdit with a the command set to bring up a browser dialog to fill the lineEdit
+
+<img src="https://user-images.githubusercontent.com/32425349/74316703-e2600780-4d2e-11ea-8679-bd35372a7a9a.png" alt="image" width="600"/>
+
 ### Required:
  - **None**
 
@@ -155,6 +165,9 @@ A cmdLineEdit with a the command set to bring up a browser dialog to fill the li
 
 ## selection (string)(Maya Only)
 A cmdLineEdit with a button to get a single selection and set the text
+
+<img src="https://user-images.githubusercontent.com/32425349/74316716-eb50d900-4d2e-11ea-913c-2183dd52cb6c.png" alt="image" width="600"/>
+
 ### Required:
  - **None**
 ##
@@ -185,6 +198,9 @@ A cmdLineEdit with a button to get a single selection and set the text
 
 ## selectionMulti (list of strings)(Maya Only)
 A cmdLineEdit with a button to get all selected items and set the text
+
+<img src="https://user-images.githubusercontent.com/32425349/74316745-fc99e580-4d2e-11ea-948d-bf2ad91601ad.png" alt="image" width="600"/>
+
 ### Required:
  - **None**
 
@@ -215,6 +231,9 @@ A cmdLineEdit with a button to get all selected items and set the text
 
 ## pyNode (PyNode)(Maya Only)
 A selection widget where the lineEdit is read-only, and it stores the single selection as a pymel PyNode
+
+<img src="https://user-images.githubusercontent.com/32425349/74316765-06234d80-4d2f-11ea-9804-20c72317f113.png" alt="image" width="600"/>
+
 ### Required:
  - **None**
 
@@ -245,6 +264,9 @@ A selection widget where the lineEdit is read-only, and it stores the single sel
 
 ## pyNodeMulti (list of PyNodes)(Maya Only)
 A selectionMulti widget where the lineEdit is read-only, and it stores the multi-selection as a list of pymel PyNodes
+
+<img src="https://user-images.githubusercontent.com/32425349/74316810-1dfad180-4d2f-11ea-9b07-143d5a7be7b6.png" alt="image" width="600"/>
+
 ### Required:
  - **None**
 
@@ -275,6 +297,9 @@ A selectionMulti widget where the lineEdit is read-only, and it stores the multi
 
 ## intSpinner (int)
 QSpinner for integer values
+
+<img src="https://user-images.githubusercontent.com/32425349/74317640-a4fc7980-4d30-11ea-8a96-0bf7dc7d9aa0.png" alt="image" height="35"/>
+
 ### Required:
  - **None**
 
@@ -301,6 +326,9 @@ QSpinner for integer values
 
 ## floatSpinner  (float)
 QSpinner for float values
+
+<img src="https://user-images.githubusercontent.com/32425349/74317906-10dee200-4d31-11ea-8f60-0d1591866490.png" alt="image" height="35"/>
+
 ### Required:
 **None**
 
@@ -327,6 +355,9 @@ QSpinner for float values
 
 ## check (bool)
 A checkbox
+
+<img src="https://user-images.githubusercontent.com/32425349/74318153-8ba7fd00-4d31-11ea-89c8-9ea8908e40cd.png" alt="image" height="35"/>
+
 ### Required:
  - **None**
 
@@ -342,3 +373,4 @@ A checkbox
  - **toolTip (str):**  A short piece of text to remind the user of the widget's function when hovered over with the mouse.
 
  - **value (bool):** Default value for the checkbox.
+
