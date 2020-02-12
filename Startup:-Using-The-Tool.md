@@ -1,30 +1,33 @@
-## Contents
+# Jump To
 * [Installation](#installation)
 * [Startup](#startup)
 * [Use](#use)
 * [Workflow Features](#workflow-features)
 
-## [Installation](#installation)
+<p>&nbsp;</p>
+
+# Installation
 First, download the required files from the [releases](https://github.com/noahalzayer/na_scratch_paper/releases) page and unzip the folder.
 
 ### Maya
-1. Drag maya_install.py in to the viewport in Maya
+&nbsp;&nbsp;1. Drag maya_install.py in to the viewport in Maya
 
-<img src="https://user-images.githubusercontent.com/32425349/74114912-7f6d4580-4b61-11ea-82c4-acb058d497eb.png" alt="image" width="800"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/32425349/74114912-7f6d4580-4b61-11ea-82c4-acb058d497eb.png" alt="image" width="800"/>
 
-###
-###
-2. Fill out Shelf Button Preferences
-
-<img src="https://user-images.githubusercontent.com/32425349/74114955-a9bf0300-4b61-11ea-8872-bf2ce80218e0.png" alt="image" width="250"/>
 
 ###
-###
-3. Click to Open The Tool
-<img src="https://user-images.githubusercontent.com/32425349/74114807-14bc0a00-4b61-11ea-95fc-45a38aad826b.png" alt="image" width="600"/>
+&nbsp;&nbsp;2. Fill out Shelf Button Preferences
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/32425349/74114955-a9bf0300-4b61-11ea-8872-bf2ce80218e0.png" alt="image" width="250"/>
+
 
 ###
-###
+&nbsp;&nbsp;3. Click to Open The Tool
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/32425349/74114807-14bc0a00-4b61-11ea-95fc-45a38aad826b.png" alt="image" width="600"/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 
 **What maya_install.py Does:**
 
@@ -33,17 +36,25 @@ It simply copies over the script files to the Maya internalVar user script direc
 ### Others
 For Vanilla Python or other programs with PySide2, add the files in the scripts directory to a directory in the Python Path
 
-## [Startup](#startup)
+<p>&nbsp;</p>
+
+# Startup
 If you added the shelf button using the maya_install.py method, it should appear on your shelf.
 <img src="https://user-images.githubusercontent.com/32425349/74114807-14bc0a00-4b61-11ea-95fc-45a38aad826b.png" alt="image" width="600"/>
 
-If not, make a menu item, shelf button or some other method of calling with the following lines:
+##
+
+If you messed up and pressed cancel, you can drag the install script again and it won't error. However, if you've edited the na_scratch_paper* python scripts, you'll need to make a separate copy beforehand as the script will overwrite the modules as part of the process.
+
+If opting out, simply make a menu item, shelf button or some other method of calling with the following lines:
 
 ```python
 import na_scratch_paper
 na_scratch_paper.run_maya()
 ```
-## [Use](#use)
+<p>&nbsp;</p>
+
+# Use
 So the tool's open, now what?
 
 <img src="https://user-images.githubusercontent.com/32425349/74115709-4cc54c00-4b65-11ea-9aa8-950c6c51ddfd.png" alt="image" width="450"/>
@@ -87,7 +98,9 @@ For cases where inputs are desired for the script or decorative elements, adding
 
 For more information on creating and marking of scripts, see the [Module Markup Documentation Page](https://github.com/noahalzayer/na_scratch_paper/wiki/Module-Markup)
 
-## [Workflow Features](#workflow-features)
+<p>&nbsp;</p>
+
+# Workflow Features
 ### Refreshing
 If you make edits to your script and wish to refresh the tab, while restarting the tool will re-read the module in a fresh way (no need to hack in some sort of reload() call,) you can also press the refresh button in the top-right corner or in the menu.
 
@@ -96,7 +109,7 @@ If you make edits to your script and wish to refresh the tab, while restarting t
 
 It will re-scan the script and rebuild the tab.
 
-### 
+###
 ### Search
 In the top search bar, you can filter out buttons or frames to find a tool
 
