@@ -9,7 +9,7 @@
 
 [Input Class Reference](https://github.com/noahalzayer/na_scratch_paper/wiki/Input-Class-Reference)
 
-[Coding Documentation](https://github.com/noahalzayer/na_scratch_paper/wiki/Class-Documentation)
+[Coding Documentation](https://github.com/noahalzayer/na_scratch_paper/wiki/Coding-Documentation)
 
 ##
 ### Other
