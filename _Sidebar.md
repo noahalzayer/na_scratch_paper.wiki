@@ -1,4 +1,4 @@
-## Sidebar
+## Table of Contents
 **Read Through in This Order...**
 
 [Home](https://github.com/noahalzayer/na_scratch_paper/wiki)
