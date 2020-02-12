@@ -4,6 +4,13 @@
 <p>&nbsp;</p>
 
 # Simple Tab Markup
+If you simply have some functions that don't require input or special display, but just buttons to run, you can feed in a module that simply has defined functions and no special markup.
+
+<img src="https://user-images.githubusercontent.com/32425349/74117074-328e6c80-4b6b-11ea-9a44-6132de1c56c1.png" alt="image" width="450"/>
+
+The tool will simply create buttons for all of the callables/functions unless excluded either through the right-click menu (more on that in [Workflow Features](https://github.com/noahalzayer/na_scratch_paper/wiki/Startup:-Using-The-Tool#workflow-features)), or adding _scratch_exclude_ to the top of the function docstring
+
+<img src="https://user-images.githubusercontent.com/32425349/74117153-8ef18c00-4b6b-11ea-87c8-ef7eabd90ab1.png" alt="image" width="450"/>
 
 
 <p>&nbsp;</p>
