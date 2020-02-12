@@ -13,7 +13,7 @@ First, download the required files from the [releases](https://github.com/noahal
 ### Maya
 &nbsp;&nbsp;1. Drag maya_install.py in to the viewport in Maya
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/32425349/74114912-7f6d4580-4b61-11ea-82c4-acb058d497eb.png" alt="image" width="800"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/32425349/74114912-7f6d4580-4b61-11ea-82c4-acb058d497eb.png" alt="image" width="500"/>
 
 
 ###
