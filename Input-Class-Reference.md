@@ -1,8 +1,22 @@
 This page describes all of the possible input widgets and all of their parameters
 # Jump To
-
+- [stretch](#stretch-no-return-value)
+- [spacer](#spacer-no-return-value)
+- [separator](#separator-no-return-value)
+- [lineedit](#lineedit-string-or-eval-return)
+- [cmdlineedit](#cmdlineedit-string-or-eval-return)
+- [browse](#browse-string)
+- [selection](#selection-stringmaya-only)
+- [selectionmulti](#selectionmulti-list-of-stringsmaya-only)
+- [pynode](#pynode-pynodemaya-only)
+- [pynodemulti](#pynodemulti-list-of-pynodesmaya-only)
+- [intspinner](#intspinner-int)
+- [floatspinner](#floatspinner--float)
+- [check](#check-bool)
 
 <p>&nbsp;</p>
+
+# Classes
 
 ## stretch (No Return Value)
 A stretchy QSpacerItem
